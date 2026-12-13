@@ -1,43 +1,69 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chidgey Cables</title>
-  <style>
-    body {
-      background-color: #000;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 2rem;
-    }
-    img {
-      max-width: 200px;
-      margin-top: 1rem;
-    }
-    h1 { font-size: 2rem; margin-top: 1rem; }
-    p { color: #ccc; margin-bottom: 2rem; }
-    a.button {
-      display: inline-block;
-      background: #7a2cf2;
-      color: white;
-      text-decoration: none;
-      padding: 0.75rem 1.5rem;
-      margin: 0.5rem;
-      border-radius: 8px;
-      font-weight: bold;
-      transition: background 0.2s;
-    }
-    a.button:hover { background: #5e1bcc; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Custom XLR cables handmade in the UK for DJs, musicians and AV techs. Get a quote from Chidgey Cables.">
+  <meta name="theme-color" content="#101013">
+  <title>Chidgey Cables | Custom XLR cables handmade in the UK</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <img src=F0A7DE18-E53C-43D7-A6FF-AB46FDE6197B.png?raw=true" alt="Chidgey Cables Logo">
-  <h1>Chidgey Cables</h1>
-  <p>Tour-grade handmade audio cables — UK made.</p>
-  <a href="YOUR_ETSY_URL" class="button">Shop on Etsy</a>
-  <a href="YOUR_EBAY_URL" class="button">Shop on eBay</a>
-  <a href="YOUR_VINTED_URL" class="button">Shop on Vinted</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#cables">
+        <img src="chidgey-logo.jpg" width="192" height="114" alt="">
+        <span>Chidgey Cables</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#cables">Cables</a>
+        <a href="#how-to-order">How to order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="cables" class="hero" aria-labelledby="product">
+      <div class="hero-copy">
+        <p class="eyebrow">Handmade in the UK</p>
+        <h1 id="product">Custom XLR <span>cables.</span></h1>
+        <p class="intro">Made to order for DJs, musicians and AV techs.</p>
+        <div class="purchase-options">
+          <div>
+            <a class="quote-button" href="mailto:sales@chidgeycables.co.uk?subject=Custom%20XLR%20cable%20quote&amp;body=Hi%20Chidgey%20Cables%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20custom%20XLR%20cables.%0D%0A%0D%0ACable%20length%3A%20%0D%0AConnector%20at%20end%20A%3A%20%0D%0AConnector%20at%20end%20B%3A%20%0D%0AQuantity%3A%20%0D%0A%0D%0AThanks%21">
+              Get an XLR quote <span aria-hidden="true">↗</span>
+            </a>
+            <p class="email-fallback">Or copy the email address<br><span>sales@chidgeycables.co.uk</span></p>
+          </div>
+          <a class="ebay-link" href="https://www.ebay.co.uk/sch/i.html?_ssn=chidgey-cables">Browse pre-built cables on eBay</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="xlr-workbench.jpg" width="1440" height="960" alt="Hands using a soldering iron to assemble an XLR cable">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+    </section>
+
+    <section id="how-to-order" class="quote-guide shell" aria-labelledby="quote-guide">
+      <div>
+        <h2 id="quote-guide">How to order</h2>
+        <p>Send these details for an XLR quote.</p>
+      </div>
+      <dl>
+        <div>
+          <dt>Cable length</dt>
+          <dd>Length of each cable.</dd>
+        </div>
+        <div>
+          <dt>Connectors</dt>
+          <dd>What you need at each end.</dd>
+        </div>
+        <div>
+          <dt>Quantity</dt>
+          <dd>How many you need.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
 </body>
 </html>
